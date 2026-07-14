@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "FileCopyApp": {
+      "commandName": "Project",
+      "commandLineArgs": "source \"C:\\Users\\DELL\\VirtualBox VMs\\Ubuntu server (slave)\\Ubuntu server (slave).vdi\" destination \"ref\\copyFile\""
+    }
+  }
+}
